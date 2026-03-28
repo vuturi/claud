@@ -1,0 +1,32 @@
+# Never commit these
+*.log
+activity.log
+history.jsonl
+*.jsonl
+
+# Personal config — set via install.sh
+claude/settings.local.json
+.env
+.env.*
+
+# Claude runtime
+cache/
+sessions/
+session-env/
+shell-snapshots/
+statsig/
+telemetry/
+debug/
+stats-cache.json
+downloads/
+backups/
+plugins/
+todos/
+plans/
+
+# Memory — personal, never share
+memory/
+projects/
+
+# macOS
+.DS_Store
